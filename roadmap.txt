@@ -1,0 +1,26 @@
+
+PROYECTO: LAVADERO RUTA
+
+FASE 1 - Organización
+[X] Definir el funcionamiento del sistema.
+[X] Elegir el rubro del proyecto.
+[X] Identificar los datos necesarios.
+
+FASE 2 - Base de datos
+[X] Crear conexión con SQLite.
+[X] Crear tabla de clientes.
+[X] Crear tabla de servicios.
+[X] Crear tabla de reservas.
+
+FASE 3 - Programación
+[X] Crear ventana principal.
+[X] Programar gestión de clientes.
+[X] Programar catálogo de lavados.
+[X] Programar registro de reservas.
+[X] Incorporar controles de horarios.
+
+FASE 4 - Pruebas
+[ ] Probar el registro de clientes.
+[ ] Comprobar las reservas.
+[ ] Revisar posibles errores.
+[ ] Preparar la presentación.
